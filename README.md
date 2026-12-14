@@ -12,11 +12,11 @@ process resource usage.
 Using Windows Installer command:
 1. Run the following command from the command prompt:
    ```
-   msiexec.exe /qb /i https://github.com/chemodax/pbench/releases/download/0.7.0/pbench-x64.msi
+   msiexec.exe /qb /i https://github.com/rimdx/pbench/releases/download/0.7.0/pbench-x64.msi
    ```
 
 Using Windows Installer GUI:
-1. Download [latest release](https://github.com/chemodax/pbench/releases/latest)
+1. Download [latest release](https://github.com/rimdx/pbench/releases/latest)
 2. Run the installation package
 
 ## Syntax
