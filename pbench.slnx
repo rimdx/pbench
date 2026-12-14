@@ -15,6 +15,6 @@
   <Folder Name="/Solution Items/src/">
     <File Path="src/Directory.Build.props" />
   </Folder>
-  <Project Path="src/Installer/Installer.wixproj" Type="b7dd6f7e-def8-4e67-b5b7-07ef123db6f0" />
+  <Project Path="src/Installer/Installer.msbuildproj" Type="13b669be-bb05-4ddf-9536-439f39a36129" />
   <Project Path="src/pbench/pbench.vcxproj" Id="edbdd074-5636-42bf-9326-a53e35898078" />
 </Solution>

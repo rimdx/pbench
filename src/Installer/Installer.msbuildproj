@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.Build.NoTargets/3.7.134">
+  <ItemGroup>
+    <Sdk Include="WixToolset.Sdk" Version="5.0.2" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(Platform)'=='x64'">
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)'=='x86'">
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Platform)'=='ARM64'">
+    <PlatformTarget>ARM64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OutputName>pbench</OutputName>
+    <OutDir>$(SolutionDir)_bin\$(Configuration)-$(Platform)\</OutDir>
+    <IntermediateOutputPath>$(SolutionDir)_bin\$(Configuration)-$(Platform)\tmp\$(MSBuildProjectName)\</IntermediateOutputPath>
+    <DefineConstants>Version=$(Version)</DefineConstants>
+    <TargetFramework>net481</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="Directory.Build.props" />
+    <None Include="LICENSE.rtf" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="WixToolset.UI.wixext" Version="5.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\pbench\pbench.vcxproj" />
+  </ItemGroup>
+</Project>
