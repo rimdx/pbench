@@ -21,10 +21,10 @@ jobs:
       uses: microsoft/setup-msbuild@v3
 
     - name: Restore
-      run: msbuild pbench.sln /t:restore /p:Configuration=Release /p:Platform=${{ matrix.platform }}
+      run: msbuild pbench.slnx /t:restore /p:Configuration=Release /p:Platform=${{ matrix.platform }}
 
     - name: Build
-      run: msbuild pbench.sln /t:build /p:Configuration=Release /p:Platform=${{ matrix.platform }} /p:RestorePackages=false
+      run: msbuild pbench.slnx /t:build /p:Configuration=Release /p:Platform=${{ matrix.platform }} /p:RestorePackages=false
 
     - name: Prepare artifact
       run: |
